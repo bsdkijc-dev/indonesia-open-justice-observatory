@@ -4,10 +4,10 @@ title: "Indonesia Open Justice Observatory (IOJO)"
 version: "1.0.0-pilot"
 date-released: "2026-11-23"
 authors:
-  - family-names: "Mustafa"
-    given-names: "Cecep"
-    orcid: ""
-    email: "cecepmustafa97@gmail.com"
+  - family-names: Mustafa
+    given-names: Cecep
+    orcid: "https://orcid.org/0000-0003-0037-497X"
+    affiliation: "Indonesian Judicial College (IJC), Mahkamah Agung RI"
 repository-code: "https://github.com/bsdkijc-dev/indonesia-open-justice-observatory"
 keywords:
   - judicial transparency
@@ -18,3 +18,10 @@ keywords:
   - data quality
 license: "MIT"
 abstract: "Independent, evidence-based judicial research infrastructure transforming verified, lawfully accessible public Indonesian judicial information into reproducible performance research, accountability indicators, and policy intelligence."
+identifiers:
+  - type: doi
+    value: "10.34740/kaggle/ds/13596524"
+    description: "Kaggle dataset: Indonesia Open Justice Observatory (2024-2025)"
+  - type: url
+    value: "https://github.com/bsdkijc-dev/indonesia-open-justice-observatory"
+    description: "GitHub repository"
